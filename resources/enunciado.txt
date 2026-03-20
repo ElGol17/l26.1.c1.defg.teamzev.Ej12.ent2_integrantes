@@ -1,0 +1,8 @@
+EMPLEADOS EMPRESA
+Una empresa conoce de sus empleados los siguientes datos: 
+nombre, sexo ((M)asculino o (F)emenino) y edad.
+Se desea que realice un algoritmo que permite determinar e imprimir la siguiente información:
+Cantidad de hombres y mujeres que trabajan en la empresa, porcentaje de mujeres que trabajan en la empresa,
+la edad y el nombre del empleado de mayor edad y cual fue el sexo menos común entre todos los empleados.
+Se dispone de los siguientes datos de varios empleados: (nombre, sexo, edad)
+(Mary, ‘F’, 30), (José, ‘M’, 25), (Carlos, ‘M’, 35), (Pedro, ‘M’, 40)

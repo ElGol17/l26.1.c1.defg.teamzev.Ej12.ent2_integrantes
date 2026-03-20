@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script type="module">
+        import cEmpresa from "./dist/controllers/Cl_cEmpresa.js";
+        new cEmpresa();
+    </script>
+    <div id="body">
+        <section id="empleado" hidden>
+            <div>
+                <h5 id="empleado_lblempleado">Agregar empleado</h5>
+            </div>
+            <div>
+                <label>Nombre:
+                    <input type="string" id="empleado_inNombre" placeholder="Nombre del Empleado">
+                </label>
+            </div>
+            <div>
+                <label>Sexo:
+                    <input type="string" id="empleado_inSexo" placeholder="M / F">
+                </label>
+            </div>
+            <div>
+                <label>Edad:
+                    <input type="number" id="empleado_inEdad" placeholder="Edad del Empleado">
+                </label>
+            </div>
+                <button id="empleado_btAceptar">Aceptar</button>
+                <button id="empleado_btCancelar">Cancelar</button>
+            </div>
+        </section>
+        <section>
+        <hr>
+        <div>
+            <button id="body_btAgregarEmpleado">Agregar Empleado</button>  
+        </div>
+        <div>
+            Cantidad de hombres que trabajan en la empresa: <span id="body_lblCantidadHombres">0</span>
+        </div>
+        <div>
+            Cantidad de mujeres que trabajan en la empresa: <span id="body_lblCantidadMujeres">0</span>
+        </div>
+        <div>
+            Porcentaje de mujeres que trabajan en la empresa: <span id="body_lblPrctMujeres">0</span>%
+        </div>
+        <div>
+            Nombre del empleado de mayor edad: <span id="body_lblNombreMayor">...</span>
+        </div>
+        <div>
+            Edad del empleado de mayor edad: <span id="body_lblEdadMayor">0</span>
+        </div>
+        <div>
+            Sexo menos común en la empresa: <span id="body_lblSexoMenosComun">...</span>
+        </div>
+        </section>
+    </body>
+</html>
